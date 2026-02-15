@@ -70,7 +70,7 @@ Prompts the user to input two tasks
 
 ## 📂 Project Structure
 
-'''
+```
 JSL02-2025-MAIN
 │
 ├── assets
@@ -87,7 +87,8 @@ JSL02-2025-MAIN
 ├── index.html
 ├── script.js
 └── README.md
-'''
+
+```
 
 ## 📸 Application Walkthrough
 
@@ -131,15 +132,16 @@ Input Normalisation
 
 All status inputs are converted to lowercase before validation to prevent case-sensitivity issues.
 
-'''
+```
 status = status.toLowerCase();
-'''
+
+```
 
 Reusable Validation Function
 
 A dedicated function ensures only valid statuses are accepted:
 
-'''
+```
 function getValidStatus() {
 let status;
 while (true) {
@@ -150,7 +152,8 @@ return status;
 alert("Invalid status. Please enter todo, doing, or done.");
 }
 }
-'''
+
+```
 
 ## 📌 How It Works
 
@@ -196,11 +199,11 @@ No build tools or installations required.
 
 Following feedback from the previous project (JSL01), a favicon was added for completeness and professional polish:
 
-'''
+```
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-'''
+```
 
 ## 🎯 Learning Outcomes
 
@@ -227,13 +230,3 @@ Following feedback from the previous project (JSL01), a favicon was added for co
 © 2025 JSL02 – Task Input & Status Validation System
 Created as part of CodeSpace Academy coursework.
 For educational purposes.
-
-If you'd like next, I can:
-
-🔥 Refine this to senior-level polish
-
-🚀 Help you write a powerful GitHub profile bio
-
-💼 Help you position this alongside your STEM + robotics leadership work to create a strong hybrid tech-education brand
-
-You’re building something bigger than just assignments here 👀
